@@ -1,0 +1,62 @@
+{
+  "gotas-105g": {
+    "sku": "BR-DRP-CAB-100-0105-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58191705768281",
+    "produtoYampi": "46697294",
+    "varianteYampi": "307879736"
+  },
+  "gotas-210g": {
+    "sku": "BR-DRP-CAB-100-0210-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58336299417945",
+    "produtoYampi": "46697295",
+    "varianteYampi": "307879737"
+  },
+  "nibs-75g": {
+    "sku": "BR-NIB-CAB-RAW-0075-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58709666562393",
+    "produtoYampi": "46697296",
+    "varianteYampi": "307879738"
+  },
+  "barra-200g": {
+    "sku": "BR-BLK-CAB-100-0200-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/48660222640473",
+    "produtoYampi": "46697297",
+    "varianteYampi": "307879739"
+  },
+  "barra-450g": {
+    "sku": "BR-BLK-CAB-100-0450-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/57618887704921",
+    "produtoYampi": "46697298",
+    "varianteYampi": "307879740"
+  },
+  "gotas-1kg": {
+    "sku": "BR-DRP-CAB-100-1000-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58142359486809",
+    "produtoYampi": "46697299",
+    "varianteYampi": "307879741"
+  },
+  "disco-36g": {
+    "sku": "BR-DIC-CAB-100-0036-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58141349216601",
+    "produtoYampi": "46697300",
+    "varianteYampi": "307879742"
+  },
+  "cha-75g": {
+    "sku": "BR-TEA-CAB-RAW-0075-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58709664530777",
+    "produtoYampi": "46697301",
+    "varianteYampi": "307879743"
+  },
+  "nibs-250g": {
+    "sku": "BR-NIB-CAB-RAW-0250-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58709666529625",
+    "produtoYampi": "46697302",
+    "varianteYampi": "307879744"
+  },
+  "kit-inicio": {
+    "sku": "BR-KIT-CUP-DRP-0105-V1",
+    "varianteShopify": "gid://shopify/ProductVariant/58160666378585",
+    "produtoYampi": "46697303",
+    "varianteYampi": "307879745"
+  }
+}
